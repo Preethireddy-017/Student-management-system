@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="index_styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>Student Management System</h1>
+    <div class="form-section">
+        <label>Student Name</label>
+        <input type="text" id="name" placeholder="Enter Student Name">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter Email">
+        <label>Course</label>
+        <input type="text" id="course" placeholder="Enter Course">
+        <label>Phone Number</label>
+        <input type="text" id="phone" placeholder="Enter Phone Number">
+        <button id="addBtn">Add Student</button>
+    </div>
+    <div class="search-box">
+        <input type="text" id="search"
+        placeholder="Search Student">
+    </div>
+    <table>
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Course</th>
+            <th>Phone</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody id="studentTable">
+        </tbody>
+    </table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
