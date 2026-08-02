@@ -35,18 +35,6 @@ Student-management-system/
 3. Double-click **index.html** or open it in your web browser.
 4. Start managing student records.
 
-## 📷 Screenshots
-
-You can add screenshots of your project here.
-
-Example:
-
-```
-screenshots/
-├── home-page.png
-├── add-student.png
-└── student-list.png
-```
 
 ## 🎯 Future Enhancements
 
